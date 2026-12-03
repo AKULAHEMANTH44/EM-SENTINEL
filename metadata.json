@@ -1,0 +1,6 @@
+{
+  "name": "EM-SENTINEL",
+  "description": "Universal Digital Intelligence and Cybersecurity Ecosystem — Modular evidence-based security assessment, seven intelligence engines, error diagnostics, and local research architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
